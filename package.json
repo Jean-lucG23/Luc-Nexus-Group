@@ -1,0 +1,9 @@
+{
+  "name": "lucnexus-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Luc Nexus Group website with Netlify Function for confirmation emails",
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}

@@ -1,0 +1,4 @@
+# Luc Nexus Group: Netlify settings (publish directory and build command stay as set in your Netlify dashboard)
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
