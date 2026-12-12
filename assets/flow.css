@@ -4,7 +4,7 @@ header{view-transition-name:hdr}main{animation:in .5s backwards}
 @keyframes out{to{opacity:0;translate:0 -16px}}@keyframes in{from{opacity:0;translate:0 24px}}
 .rv{opacity:0;translate:0 20px;transition:.6s}.rv.in{opacity:1;translate:0}
 .go{display:inline-block;background:linear-gradient(90deg,#22d3ee,#3b82f6);color:#06101f;font-weight:700;padding:.85rem 1.6rem;border-radius:99px;box-shadow:0 8px 24px #22d3ee33;transition:transform .2s}.go:hover{transform:translateY(-3px)}
-.fab{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:50}
+.fab{position:fixed;right:1rem;bottom:calc(4.75rem + env(safe-area-inset-bottom,0px));z-index:50}
 .ask{width:min(34rem,94vw);max-height:92vh;background:#0d1730;color:#cbd5e1;border:1px solid #22d3ee55;border-radius:1.5rem;padding:1.5rem}
 .ask[open]{animation:in .35s}.ask::backdrop{background:#030712cc;backdrop-filter:blur(6px)}
 .ask h2{color:#fff;font-size:1.4rem;font-weight:800}.ask p{margin:1rem 0 .5rem}.ask .x{float:right;font-size:1.6rem}
@@ -28,7 +28,7 @@ header{view-transition-name:hdr}main{animation:in .5s backwards}
 .acts .act:hover{transform:translateY(-3px);box-shadow:0 8px 22px #22d3ee33}.acts .enq{background:linear-gradient(90deg,#22d3ee,#3b82f6);color:#06101f}
 .acts .add{border:1px solid #22d3ee;color:#67e8f9}.acts .more{background:#13213d;border:1px solid #27466f;color:#e2e8f0}.added{background:#065f46!important;border-color:#34d399!important;color:#fff!important}
 @media(max-width:639px){.acts .act{width:100%}}
-.toast{position:fixed;left:50%;bottom:5.5rem;translate:-50% 20px;opacity:0;pointer-events:none;z-index:60;width:max-content;max-width:90vw;background:#13294a;color:#fff;border:1px solid #22d3ee;border-radius:99px;padding:.6rem 1.1rem;font-size:.9rem;transition:.3s}.toast.on{opacity:1;translate:-50% 0}
+.toast{position:fixed;left:50%;bottom:9rem;translate:-50% 20px;opacity:0;pointer-events:none;z-index:60;width:max-content;max-width:90vw;background:#13294a;color:#fff;border:1px solid #22d3ee;border-radius:99px;padding:.6rem 1.1rem;font-size:.9rem;transition:.3s}.toast.on{opacity:1;translate:-50% 0}
 
 .finish{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1rem;text-align:center;margin:5rem 1rem 2rem}
 .tl button.go.ai{border:2px solid transparent;color:#fff;background:linear-gradient(#0d1730,#0d1730) padding-box,conic-gradient(from var(--a),#22d3ee,#8b5cf6,#3b82f6,#22d3ee) border-box}
