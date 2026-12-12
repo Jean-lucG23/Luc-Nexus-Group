@@ -25,7 +25,7 @@ const LOGO_URL    = 'https://lucnexusgroup.com/assets/email-logo.png';
 const SERVICES = [
   'Basic Network Troubleshooting', 'Basic Connectivity Check', 'Device Configuration Support',
   'Network Assessment & Design', 'Network Implementation or Deployment',
-  'Network Security, Optimization, & Cloud Integration', 'Discovery call'
+  'Network Security, Optimization, & Cloud Integration', 'Web Studio: Website Design & Digital Presence', 'Discovery call'
 ];
 
 const env = process.env;

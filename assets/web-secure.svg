@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img"><title>A secure website protected by a shield and padlock</title><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00f2fe"/><stop offset="1" stop-color="#4facfe"/></linearGradient>
+<radialGradient id="rg"><stop offset="0" stop-color="#00f2fe" stop-opacity=".3"/><stop offset="1" stop-color="#00f2fe" stop-opacity="0"/></radialGradient>
+<pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1f293d"/></pattern>
+<style>.rg{transform-box:fill-box;transform-origin:center;animation:rp 3.2s ease-out infinite}.r2{animation-delay:1.06s}.r3{animation-delay:2.12s}
+@keyframes rp{0%{transform:scale(.5);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+.th{animation:th 4s linear infinite}@keyframes th{0%{transform:translateX(0);opacity:0}10%{opacity:1}55%{opacity:1}70%{transform:translateX(150px);opacity:0}100%{opacity:0}}
+.ok{animation:ok 4s ease-in-out infinite}@keyframes ok{0%,60%{opacity:0}75%,100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+<rect width="640" height="400" fill="#0a0f1d"/><rect width="640" height="400" fill="url(#gr)" opacity=".5"/><circle cx="360" cy="200" r="190" fill="url(#rg)"/>
+<circle class="rg" cx="360" cy="200" r="110" fill="none" stroke="#00f2fe" stroke-width="2"/><circle class="rg r2" cx="360" cy="200" r="110" fill="none" stroke="#4facfe" stroke-width="2"/><circle class="rg r3" cx="360" cy="200" r="110" fill="none" stroke="#8a2be2" stroke-width="2"/>
+<path d="M360 96l92 34v62c0 62-40 98-92 118-52-20-92-56-92-118v-62z" fill="#111a2e" stroke="url(#g)" stroke-width="4"/>
+<rect x="326" y="190" width="68" height="52" rx="9" fill="#0a0f1d" stroke="#00f2fe" stroke-width="3"/><path d="M340 190v-16a20 20 0 0 1 40 0v16" fill="none" stroke="#00f2fe" stroke-width="5" stroke-linecap="round"/><circle cx="360" cy="212" r="6" fill="#00f2fe"/><rect x="357" y="214" width="6" height="14" rx="3" fill="#00f2fe"/>
+<g font-family="monospace" font-size="13"><g class="th" fill="#f87171"><rect x="40" y="130" width="86" height="26" rx="6" fill="#2a1520" stroke="#f87171"/><text x="52" y="148">bad bot</text></g><g class="th" style="animation-delay:1.6s" fill="#f87171"><rect x="40" y="240" width="96" height="26" rx="6" fill="#2a1520" stroke="#f87171"/><text x="52" y="258">spam form</text></g>
+<g class="ok" fill="#4ade80"><rect x="490" y="170" width="120" height="26" rx="6" fill="#0d2a1f" stroke="#4ade80"/><text x="502" y="188">visitor ✓ HTTPS</text></g></g>
+</svg>

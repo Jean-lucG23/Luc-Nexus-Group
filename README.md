@@ -36,3 +36,15 @@ Pages: index, about, services, process, contact, privacy-policy, terms, 404.
 ## Favicon (Google search icon)
 - New: favicon.ico, favicon-48.png, favicon-96.png, favicon-192.png, apple-touch-icon.png. Upload all five to the ROOT (public_html), beside index.html, not inside assets/.
 - Every page now links them. After uploading, check https://lucnexusgroup.com/favicon.ico opens, then request indexing of the home page in Google Search Console.
+
+## Update 5 Dec 2026: Website Design & Development service
+- New service added (7th service): services.html (new #web-design card + chip), index.html (banner under the services grid + "I need a website" finder button), contact.html (new dropdown option), process.html (new FAQ + FAQ schema), about.html (extra paragraph).
+- New file: assets/ill-web.svg (illustration). Upload it with the rest.
+- netlify/functions/send-confirmation.js: "Website Design & Development" added to the SERVICES list. Redeploy so the confirmation email names the service instead of "Not specified".
+- Wording of the "What this can include" list on the services page is a draft: edit it to match exactly what you offer.
+
+## Update 6 Dec 2026: Luc Nexus Web Studio (additional service, own page)
+- Website design is now an ADDITIONAL service called "Luc Nexus Web Studio" (service name: "Web Studio: Website Design & Digital Presence"), no longer one of the core services. Services page is back to six core services plus an "Additional Service" banner linking to the new page.
+- New: web-design.html, assets/web.css (page styles), assets/web-hero.svg, assets/web-stack.svg, assets/web-secure.svg. Upload all of them.
+- Changed: services.html (card/chip removed, banner added), index.html (banner + finder button now open web-design.html), assets/site.js (finder supports data-href; version query ?v=20261114 should be bumped), contact.html (dropdown option renamed), process.html (FAQ), about.html, sitemap.xml, netlify/functions/send-confirmation.js (service name; redeploy), and a "Web Studio" link in every page's menu and footer.
+- Claims to check before publishing: the "53% of mobile visits abandoned after 3 seconds" figure is a widely quoted Google study; the "5+ years" matches your About page. The load-time bar is labelled illustrative.

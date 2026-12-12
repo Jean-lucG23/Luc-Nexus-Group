@@ -1,11 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lucnexusgroup.com/</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://lucnexusgroup.com/about.html</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://lucnexusgroup.com/services.html</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://lucnexusgroup.com/process.html</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://lucnexusgroup.com/contact.html</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/about.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/services.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/web-design.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/process.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/contact.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://lucnexusgroup.com/privacy-policy.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://lucnexusgroup.com/terms.html</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://lucnexusgroup.com/speed-test.html</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/resources.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/health-check.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/power-calculator.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/guide-slow-office-wifi.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/guide-power-cuts.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/guide-office-network-security.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/service-troubleshooting.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/service-connectivity-check.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/service-device-configuration.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/service-assessment-design.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/service-implementation.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://lucnexusgroup.com/service-security-cloud.html</loc><lastmod>2026-12-12</lastmod></url>
 </urlset>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img"><title>A laptop, tablet and phone showing the same responsive website</title><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00f2fe"/><stop offset="1" stop-color="#4facfe"/></linearGradient>
+<linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a2be2"/><stop offset="1" stop-color="#00f2fe"/></linearGradient>
+<radialGradient id="rg"><stop offset="0" stop-color="#4facfe" stop-opacity=".38"/><stop offset="1" stop-color="#4facfe" stop-opacity="0"/></radialGradient>
+<pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1f293d" stroke-width="1"/></pattern>
+<style>
+.fl{animation:fl 6s ease-in-out infinite}.fl2{animation:fl 7s ease-in-out infinite -2s}.fl3{animation:fl 5s ease-in-out infinite -1s}
+@keyframes fl{50%{transform:translateY(-9px)}}
+.sc{animation:sc 5s ease-in-out infinite}@keyframes sc{0%,100%{transform:translateY(0)}50%{transform:translateY(-38px)}}
+.bar{transform-box:fill-box;transform-origin:left;animation:gr 4s ease-in-out infinite}@keyframes gr{0%{transform:scaleX(.15)}40%,80%{transform:scaleX(1)}100%{transform:scaleX(.15)}}
+.pl{animation:pl 2.4s ease-in-out infinite}@keyframes pl{50%{opacity:.35}}
+.dash{stroke-dasharray:4 8;animation:dash 1.3s linear infinite}@keyframes dash{to{stroke-dashoffset:-24}}
+.cur{animation:k 1s steps(2,end) infinite}@keyframes k{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<rect width="640" height="440" fill="#0a0f1d"/><rect width="640" height="440" fill="url(#gr)" opacity=".55"/><circle cx="320" cy="215" r="230" fill="url(#rg)"/>
+<path d="M60 380 Q320 300 580 380" fill="none" stroke="#00f2fe" stroke-opacity=".5" class="dash" stroke-width="2"/>
+<!-- laptop -->
+<g class="fl"><rect x="130" y="60" width="380" height="238" rx="14" fill="#111a2e" stroke="url(#g)" stroke-width="3"/>
+<rect x="146" y="76" width="348" height="206" rx="6" fill="#0a0f1d"/>
+<rect x="146" y="76" width="348" height="22" rx="6" fill="#17233b"/><circle cx="160" cy="87" r="4" fill="#00f2fe"/><circle cx="174" cy="87" r="4" fill="#4facfe"/><circle cx="188" cy="87" r="4" fill="#8a2be2"/>
+<rect x="210" y="81" width="190" height="12" rx="6" fill="#0a0f1d" stroke="#1f293d"/><path d="M220 87h4v-2.5a2 2 0 0 0-4 0z" fill="#4ade80"/><rect x="230" y="85" width="70" height="4" rx="2" fill="#4facfe" opacity=".6"/>
+<g clip-path="url(#cp)"><clipPath id="cp"><rect x="146" y="98" width="348" height="184"/></clipPath>
+<g class="sc"><rect x="146" y="98" width="348" height="12" fill="#111a2e"/>
+<rect x="164" y="122" width="150" height="16" rx="4" fill="url(#g)"/><rect x="164" y="146" width="120" height="8" rx="4" fill="#2a3a5c"/><rect x="164" y="162" width="140" height="8" rx="4" fill="#2a3a5c"/>
+<rect x="164" y="184" width="76" height="22" rx="11" fill="url(#p)"/>
+<rect x="340" y="120" width="136" height="92" rx="10" fill="#111a2e" stroke="#1f293d"/><path d="M352 198l26-32 20 20 18-26 36 38z" fill="#4facfe" opacity=".55"/><circle cx="450" cy="140" r="9" fill="#00f2fe" opacity=".8"/>
+<rect x="164" y="226" width="96" height="62" rx="8" fill="#111a2e" stroke="#1f293d"/><rect x="274" y="226" width="96" height="62" rx="8" fill="#111a2e" stroke="#1f293d"/><rect x="384" y="226" width="92" height="62" rx="8" fill="#111a2e" stroke="#1f293d"/>
+<rect class="bar" x="174" y="262" width="76" height="6" rx="3" fill="#00f2fe"/><rect class="bar" x="284" y="262" width="76" height="6" rx="3" fill="#4facfe" style="animation-delay:.4s"/><rect class="bar" x="394" y="262" width="72" height="6" rx="3" fill="#8a2be2" style="animation-delay:.8s"/></g></g></g>
+<path d="M92 298h456l-26 22H118z" fill="#17233b" stroke="url(#g)" stroke-width="2" transform="translate(0 0)" class="fl"/>
+<!-- tablet -->
+<g class="fl2"><rect x="28" y="200" width="104" height="150" rx="12" fill="#111a2e" stroke="#4facfe" stroke-width="2.5"/><rect x="38" y="212" width="84" height="126" rx="5" fill="#0a0f1d"/>
+<rect x="46" y="222" width="68" height="10" rx="3" fill="url(#g)"/><rect x="46" y="240" width="52" height="5" rx="2" fill="#2a3a5c"/><rect x="46" y="251" width="60" height="5" rx="2" fill="#2a3a5c"/><rect x="46" y="266" width="68" height="34" rx="6" fill="#111a2e" stroke="#1f293d"/><path d="M52 294l14-16 11 10 8-11 15 17z" fill="#4facfe" opacity=".5"/><rect x="46" y="310" width="34" height="14" rx="7" fill="url(#p)"/></g>
+<!-- phone -->
+<g class="fl3"><rect x="532" y="150" width="76" height="168" rx="14" fill="#111a2e" stroke="#00f2fe" stroke-width="2.5"/><rect x="541" y="166" width="58" height="140" rx="5" fill="#0a0f1d"/><rect x="560" y="156" width="20" height="4" rx="2" fill="#1f293d"/>
+<rect x="547" y="176" width="46" height="9" rx="3" fill="url(#g)"/><rect x="547" y="192" width="36" height="4" rx="2" fill="#2a3a5c"/><rect x="547" y="201" width="42" height="4" rx="2" fill="#2a3a5c"/><rect x="547" y="214" width="46" height="30" rx="6" fill="#111a2e" stroke="#1f293d"/><path d="M552 240l11-13 9 8 6-8 10 13z" fill="#4facfe" opacity=".5"/><rect x="547" y="254" width="46" height="14" rx="7" fill="url(#p)"/><rect x="547" y="276" width="46" height="22" rx="6" fill="#111a2e" stroke="#1f293d"/></g>
+<!-- floating chips -->
+<g font-family="monospace" font-size="15" fill="#00f2fe"><text x="64" y="120" class="pl">&lt;html&gt;</text><text x="548" y="96" class="pl" style="animation-delay:.8s" fill="#4facfe">{ css }</text><text x="500" y="400" class="pl" style="animation-delay:1.4s" fill="#b19cd9">https://<tspan class="cur">_</tspan></text></g>
+</svg>
